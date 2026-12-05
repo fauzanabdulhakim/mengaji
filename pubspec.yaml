@@ -88,7 +88,7 @@ dependencies:
   share_plus: ^13.3.1
   home_widget: ^0.9.0
   string_similarity: ^2.1.1
-  flutter_map: ^8.2.2
+  flutter_map: ^8.4.0
   latlong2: ^0.9.1
   
   # Google Sign-In & Drive API untuk Backup & Restore
