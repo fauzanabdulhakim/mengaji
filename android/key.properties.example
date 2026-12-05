@@ -1,0 +1,8 @@
+# Copy this file to `android/key.properties` and replace the placeholder values
+# with your own Android release keystore credentials.
+# NEVER commit `android/key.properties` or any `.jks`/`.keystore` file to Git.
+
+storePassword=CHANGE_ME_STRONG_STORE_PASSWORD
+keyPassword=CHANGE_ME_STRONG_KEY_PASSWORD
+keyAlias=upload
+storeFile=/absolute/or/relative/path/to/upload-keystore.jks

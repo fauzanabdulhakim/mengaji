@@ -1,0 +1,38 @@
+name: Feature Request
+description: Suggest an improvement or new feature for Mengaji.
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make Mengaji more helpful for daily worship? Share the details below!
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or user need
+      description: Describe the problem you are experiencing or the workflow you want to improve.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe how you envision this feature working.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any alternative approaches or existing features you considered.
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Willingness to contribute
+      options:
+        - label: I would like to help implement this feature in a Pull Request.

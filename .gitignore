@@ -1,0 +1,85 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+.gradle-user-home-clean/
+android/build/
+
+# Signing keys & secrets
+key.properties
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.pem
+**/*.key
+**/google-services.json
+**/google-service.json
+**/GoogleService-Info.plist
+lib/firebase_options.dart
+SHA1_RELEASE_KEY.txt
+.env
+.env.*
+*.env
+analysis.txt
+
+# Local workspace, mockups & AI agent tool directories
+scratch/
+desain mengaji/
+.agents/
+.claude/
+.commandcode/
+.hermes/
+.kilo/
+.kiro/
+skills-lock.json
+AGENTS.md
+docs/agents/
+
+# Internal audit & private operational notes
+docs/AUDIT_DAN_ANALISIS_PROJECT.md
+docs/AUDIT_KOMPREHENSIF_DAN_STRATEGI_VPS.md
+docs/PANDUAN_ASO_PLAY_STORE.md
+docs/RISET_DESKRIPSI_PLAY_CONSOLE.md
+docs/research/public-readiness-audit.md

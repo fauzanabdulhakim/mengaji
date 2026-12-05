@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/widget_background">
+
+    <TextView
+        android:id="@+id/widget_prayer_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sholat Berikutnya"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:alpha="0.8" />
+
+    <TextView
+        android:id="@+id/widget_prayer_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Maghrib"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/widget_prayer_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="18:05"
+        android:textColor="#FFFFFF"
+        android:fontFamily="sans-serif-black"
+        android:textSize="32sp"
+        android:layout_marginTop="0dp" />
+
+    <TextView
+        android:id="@+id/widget_prayer_location"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jakarta"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:alpha="0.8"
+        android:layout_marginTop="4dp" />
+</LinearLayout>

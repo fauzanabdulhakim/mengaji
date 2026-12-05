@@ -1,0 +1,34 @@
+Mengaji adalah aplikasi Al-Qur'an digital 30 Juz offline, jadwal sholat & alarm adzan otomatis, serta kompas arah kiblat akurat yang dirancang ringan, modern, bebas iklan mengganggu, dan mudah digunakan oleh seluruh umat Muslim di Indonesia.
+
+📖 AL-QUR'AN DIGITAL 30 JUZ OFFLINE & TAJWID BERWARNA
+• Baca Al-Qur'an lengkap 114 Surah dan 30 Juz tanpa kuota internet (100% Offline setelah sinkronisasi awal yang hanya ~1 MB).
+• Dua mode bacaan nyaman: Mode Per Ayat (dengan terjemahan Bahasa Indonesia Kemenag) dan Mode Mushaf Uthmani.
+• Tajwid Berwarna Interaktif: Sentuh huruf berwarna untuk melihat penjelasan lengkap 9 hukum bacaan tajwid (Ikhfa, Idgham, Iqlab, Ghunnah, Qalqalah, Mad Wajib, Mad Jaiz, Mad Lazim) beserta cara membacanya.
+• Pengaturan ukuran huruf Arab (20 pt – 44 pt) yang ramah bagi lansia dan nyaman di mata dengan Mode Gelap (Dark Mode).
+
+🎧 AUDIO MUROTTAL AL-QUR'AN QARI INTERNASIONAL
+• Dengarkan lantunan murottal Al-Qur'an per ayat maupun 1 surah penuh untuk membantu hafalan (tahfidz) dan tadarus harian.
+• Pilihan Qari ternama dunia: Syaikh Mishary Rashid Alafasy, Abdurrahman As-Sudais, Maher Al-Muaiqly, Abdullah Basfar, dan banyak lagi.
+
+💡 TEMUKAN JAWABAN AL-QUR'AN (SMART SEARCH EMOSI & TOPIK)
+• Sedang merasa sedih, cemas, takut, gelisah, lelah, marah, kesepian, mencari rezeki, atau ingin bertaubat?
+• Gunakan fitur "Temukan Jawaban" untuk menemukan ayat-ayat penenang hati dari Al-Qur'an sesuai perasaan dan kondisi hidup yang sedang kamu alami.
+
+🕌 JADWAL SHOLAT KEMENAG & ALARM ADZAN OTOMATIS
+• Jadwal sholat 8 waktu akurat (Imsak, Subuh, Terbit, Dhuha, Dzuhur, Ashar, Maghrib, Isya) untuk 500+ kabupaten/kota di seluruh Indonesia dengan deteksi lokasi GPS otomatis.
+• Tetap bekerja 100% offline dengan perhitungan astronomis waktu sholat saat berada di daerah tanpa sinyal internet.
+• Notifikasi & Audio Adzan berkumandang otomatis (Adzan Subuh khusus & Adzan waktu sholat wajib) lengkap dengan tombol hentikan lewat tombol volume HP.
+
+🧭 KOMPAS ARAH KIBLAT AKURAT & PETA MASJID TERDEKAT
+• Penunjuk arah kiblat presisi tinggi ke Ka'bah (Makkah) dengan indikator jarak kilometer, akurasi sensor, dan fitur Kunci Arah Kiblat.
+• Pencari Masjid & Musholla Terdekat lengkap dengan peta interaktif, jarak real-time, kompas penunjuk arah, dan rute navigasi jalan menuju masjid.
+
+📿 TASBIH DIGITAL HAPTIK & KALENDER PUASA HIJRIYAH
+• Tasbih digital untuk dzikir pagi, petang, dan bakda sholat dengan getaran haptik nyaman (target 33x, 99x, custom, atau tanpa batas).
+• Kalender Hijriyah & Jadwal Puasa Sunnah lengkap (Puasa Senin-Kamis, Ayyamul Bidh, Ramadhan, Syawal, Arafah, Tasu'a & Asyura).
+
+📱 WIDGET LAYAR UTAMA & CLOUD BACKUP GOOGLE DRIVE
+• 3 Widget Android elegan: Widget Jadwal Sholat Berikutnya, Widget Ayat Hari Ini, dan Widget Progres Mengaji & Streak Harian.
+• Simpan dan pulihkan bookmark ayat, riwayat bacaan terakhir (Last Read), serta streak mengaji dengan aman ke Google Drive pribadi Anda.
+
+Download Mengaji sekarang — teman ibadah harian Muslim Indonesia yang ringan, cepat, akurat, dan menenangkan hati!

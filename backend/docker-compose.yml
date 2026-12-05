@@ -1,0 +1,45 @@
+services:
+  mengaji-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mengaji-api:latest
+    container_name: mengaji-api
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8095:8095"
+    environment:
+      NODE_ENV: production
+      PORT: "8095"
+      PUBLIC_BASE_URL: "${PUBLIC_BASE_URL:-https://example.com}"
+      ALLOWED_ORIGIN: "${ALLOWED_ORIGIN:-*}"
+      RATE_LIMIT_WINDOW_MS: "${RATE_LIMIT_WINDOW_MS:-60000}"
+      RATE_LIMIT_MAX: "${RATE_LIMIT_MAX:-120}"
+      DATA_DIR: "/data"
+      AUTO_BUILD_DATASET: "true"
+    volumes:
+      - mengaji_data:/data
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 256M
+        reservations:
+          cpus: "0.05"
+          memory: 32M
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - mengaji-net
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  mengaji-net:
+    driver: bridge
+
+volumes:
+  mengaji_data:

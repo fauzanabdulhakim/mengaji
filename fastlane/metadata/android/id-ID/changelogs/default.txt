@@ -1,0 +1,4 @@
+• Pembaruan mesin Offline-First: Unduh 30 Juz Al-Qur'an, Terjemahan Bahasa Indonesia, dan Tajwid Berwarna dalam hitungan detik (~1 MB).
+• Kaligrafi Uthmani Scheherazade New resmi yang tajam dengan slider pengatur ukuran huruf Arab (20–44 pt).
+• Peningkatan kecepatan pencarian Masjid Terdekat dengan teknologi Geohash Caching & rute navigasi.
+• Fitur berbagi kartu ayat ke WhatsApp & sosial media dengan tautan langsung (Deep Link).
