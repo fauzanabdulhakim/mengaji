@@ -60,7 +60,7 @@ dependencies:
   # Hijri Calendar
   hijri: ^3.0.1
   # Notifications
-  flutter_local_notifications: ^23.0.3
+  flutter_local_notifications: ^23.0.4
   # UI Components
   flutter_svg: ^2.5.0
   shimmer: ^4.0.0
