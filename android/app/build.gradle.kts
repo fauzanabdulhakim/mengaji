@@ -91,7 +91,7 @@ flutter {
 }
 
 dependencies {
-    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
 }
 
 // Lewati validasi minAgpVersion pada AAR metadata (androidx.core 1.19.0 membutuhkan metadata AGP 9.1.0 namun tetap kompatibel dikompilasi di AGP 8.9.1)
