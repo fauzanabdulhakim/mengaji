@@ -89,7 +89,7 @@ dependencies:
   home_widget: ^0.9.0
   string_similarity: ^2.1.1
   flutter_map: ^8.2.2
-  latlong2: ^0.9.1
+  latlong2: ^0.10.1
   
   # Google Sign-In & Drive API untuk Backup & Restore
   google_sign_in: ^6.2.1
