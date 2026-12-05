@@ -62,7 +62,7 @@ dependencies:
   # Notifications
   flutter_local_notifications: ^23.0.3
   # UI Components
-  flutter_svg: ^2.5.0
+  flutter_svg: ^2.5.1
   shimmer: ^4.0.0
   showcaseview: ^5.0.1
   dynamic_color: ^2.1.0
