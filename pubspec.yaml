@@ -92,10 +92,10 @@ dependencies:
   latlong2: ^0.9.1
   
   # Google Sign-In & Drive API untuk Backup & Restore
-  google_sign_in: ^6.2.1
+  google_sign_in: ^7.2.0
   googleapis: ^16.0.0
   googleapis_auth: ^2.0.0
-  extension_google_sign_in_as_googleapis_auth: ^2.0.7
+  extension_google_sign_in_as_googleapis_auth: ^3.0.0
 
 dev_dependencies:
   flutter_test:
